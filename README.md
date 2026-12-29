@@ -2,6 +2,8 @@
 
 A concept booking site for a small resort in Langkawi, where guests choose their nights by the moon. Pick a date and the whole bay changes to match it: a full moon lights the water, and a new moon brings out the stars.
 
+**Live site:** https://hyekaljap.github.io/teluk-purnama-resort/
+
 ![Home page on a full moon night](docs/home.jpg)
 
 Website by Halaman Digital. The resort, prices and policies are made up.
@@ -26,6 +28,10 @@ React, Three.js, GLSL shaders and Vite. The finished site is a single HTML file.
     npm install
     npm run dev      # work on it locally
     npm run build    # finished page goes to dist/index.html
+
+## Hosting
+
+The site is on GitHub Pages. Every push to `main` builds it again and updates the live page, using `.github/workflows/deploy.yml`.
 
 ## Files
 
